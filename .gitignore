@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+
+# Streamlit
+.streamlit/
+
+# Vector database (Chroma)
+chroma_langchain_db/
+
+# Data / PDFs
+data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Langchain tests
+Langchain_Ollama.py
+*.ipynb
+*.ipynb_checkpoints
+Lanchain_Memory_Strategies.png
+Langchain_Components.jpg
