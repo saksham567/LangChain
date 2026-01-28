@@ -50,6 +50,5 @@ def query_rag(query_text: str):
     # return response_text
 
     return response_text.content
-
 if __name__ == "__main__":
     main()
