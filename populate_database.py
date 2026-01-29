@@ -1,8 +1,10 @@
 import argparse
 import os
 import shutil
+## PyMUPDFLoader is a better loader with much more metadata information
 from langchain_community.document_loaders import PyPDFDirectoryLoader
 from langchain_core.documents import Document
+## Document consist of page_content which is string, and metadata which is dictionary consisting of souce, pages etc for easier or semantic retrieval
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 from get_embedding_function import get_embedding_function
 from langchain_chroma import Chroma
